@@ -85,6 +85,44 @@ body {
     background: linear-gradient(90deg, var(--light-primary), var(--light-emphasis));
 }
 
+/* Language switch (IT/EN) */
+.lang-switch {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    display: inline-flex;
+    padding: 3px;
+    gap: 2px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+.lang-switch a {
+    min-width: 38px;
+    padding: 5px 10px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch a.is-active {
+    background: #ffffff;
+    color: var(--light-primary);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+}
+
+.lang-switch a:not(.is-active):hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
 /* Visually Hidden Utility for SEO */
 .visually-hidden {
     position: absolute !important;

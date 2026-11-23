@@ -1,16 +1,21 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=/it/">
-    <link rel="canonical" href="https://card.qc-tech.co.uk/it">
-    <title>Quantum Code Technologies Ltd. | Contatti</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://card.qc-tech.co.uk/en/">
+    <title>Quantum Code Technologies Ltd. | Contact</title>
     <script>
-        // Immediate JS redirect (faster than meta refresh on most browsers)
-        window.location.replace('/it/');
+        // Normalmente il reindirizzamento lo fa Vercel in base al Paese (vercel.json).
+        // Fallback: lingua principale del browser -> /it/ se italiano, altrimenti /en/.
+        (function () {
+            var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+            window.location.replace(l === 'it' || l.indexOf('it-') === 0 ? '/it/' : '/en/');
+        })();
     </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
 </head>
 <body>
-    <p>Reindirizzamento... Se non vieni reindirizzato automaticamente, <a href="/it/">clicca qui</a>.</p>
+    <p><a href="/en/">English</a> · <a href="/it/">Italiano</a></p>
 </body>
 </html>
