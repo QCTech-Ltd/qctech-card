@@ -286,6 +286,18 @@ body {
     box-shadow: none;
 }
 
+.icon-linkedin {
+    color: #0a66c2;
+    background: color-mix(in srgb, #0a66c2 8%, white);
+    border-color: color-mix(in srgb, #0a66c2 20%, var(--light-border));
+}
+
+.grid-item:hover .icon-linkedin {
+    color: #0a66c2;
+    background: color-mix(in srgb, #0a66c2 12%, white);
+    box-shadow: none;
+}
+
 .item-details {
     text-align: center;
 }
