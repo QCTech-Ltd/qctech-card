@@ -122,8 +122,9 @@ END:VCARD`;
     if (posterBox) {
         POSTER_LOCATIONS.forEach((place) => {
             const a = document.createElement('a');
-            a.className = 'btn-secondary';
-            a.textContent = place;
+            a.className = 'btn-secondary btn-poster';
+            a.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 1 1 7.99 4.42zm8-17.43A11.3 11.3 0 0 0 12.05.75C5.82.75.75 5.82.75 12.04c0 1.99.52 3.93 1.51 5.65L.65 23.25l5.7-1.5a11.3 11.3 0 0 0 5.7 1.45h.01c6.23 0 11.29-5.07 11.3-11.3a11.2 11.2 0 0 0-3.31-7.99z"/></svg>';
+            a.appendChild(document.createTextNode(place));
             a.target = '_blank';
             a.rel = 'noopener';
             a.href = `https://wa.me/${POSTER_WHATSAPP}?text=${encodeURIComponent(POSTER_MESSAGE.replace('{place}', place))}`;

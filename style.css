@@ -543,3 +543,21 @@ body {
 .poster-locations .btn-secondary {
     text-decoration: none;
 }
+
+.poster-locations .btn-poster {
+    white-space: nowrap;
+    padding: 12px 10px;
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: var(--light-text);
+}
+
+.poster-locations .btn-poster svg {
+    color: #16a34a;
+    flex-shrink: 0;
+}
+
+.poster-locations .btn-poster:hover {
+    background: #dcfce7;
+    border-color: #86efac;
+}
