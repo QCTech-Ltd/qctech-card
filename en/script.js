@@ -112,4 +112,22 @@ END:VCARD`;
             }
         }
     });
+
+    // 5. Poster locations: pre-filled WhatsApp message to the UK business number
+    // To add a location, add one entry to this array.
+    const POSTER_LOCATIONS = ['London', "Bishop's Stortford"];
+    const POSTER_WHATSAPP = '447754812247';
+    const POSTER_MESSAGE = "Hi QC Tech, I saw your poster in {place} and I'd like to know more.";
+    const posterBox = document.getElementById('poster-locations');
+    if (posterBox) {
+        POSTER_LOCATIONS.forEach((place) => {
+            const a = document.createElement('a');
+            a.className = 'btn-secondary';
+            a.textContent = place;
+            a.target = '_blank';
+            a.rel = 'noopener';
+            a.href = `https://wa.me/${POSTER_WHATSAPP}?text=${encodeURIComponent(POSTER_MESSAGE.replace('{place}', place))}`;
+            posterBox.appendChild(a);
+        });
+    }
 });

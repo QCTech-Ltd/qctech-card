@@ -521,3 +521,25 @@ body {
         font-size: 21px;
     }
 }
+/* Poster locations block */
+.poster-block {
+    margin: 16px 0;
+}
+
+.poster-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--light-text);
+    margin: 0 0 10px;
+    text-align: center;
+}
+
+.poster-locations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.poster-locations .btn-secondary {
+    text-decoration: none;
+}
